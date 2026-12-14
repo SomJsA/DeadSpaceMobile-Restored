@@ -9,8 +9,8 @@ An unofficial restoration based on version 1.3.34 of the original iOS game. Play
 
 - **升级前请备份存档。** 请从下表的 Releases 下载安装包，公开源码快照可能稍早。首次游玩建议使用智能分辨率。  
   **Back up your saves before updating.** Get the installer from Releases below. Public source snapshots may lag behind. Start with Smart resolution.
-- **Windows** 可导入原版 IPA、已有的 `vandal.marker`，或从本项目的 iOS DATA 和 Android DATA / HD 安装包提取原版游戏。高清纹理仍需 `vandal.marker`。  
-  **Windows** accepts the original IPA or `vandal.marker` and can extract verified original game data from this project’s iOS DATA and Android DATA / HD packages. HD textures still require `vandal.marker`.
+- **Windows** 可导入原版 IPA、已有的 [`vandal.marker`](如何获得vandal.marker.md)，或从本项目的 iOS DATA 和 Android DATA / HD 安装包提取原版游戏。高清纹理仍需 [`vandal.marker`](如何获得vandal.marker.md)。  
+  **Windows** accepts the original IPA or [`vandal.marker`](如何获得vandal.marker.md) and can extract verified original game data from this project’s iOS DATA and Android DATA / HD packages. HD textures still require [`vandal.marker`](如何获得vandal.marker.md).
 - **Android** 选择 DATA（原版纹理）或 HD（4× 纹理）其一。**iOS / iPadOS** 的 DATA IPA 需签名侧载，游戏采用静态 ARM64 转译，无需 JIT。  
   **Android** users can choose DATA (original textures) or HD (4× textures). **iOS / iPadOS** users need to sign and sideload the DATA IPA. The game uses ahead-of-time ARM64 translation and runs without JIT.
 
@@ -60,27 +60,27 @@ The original Android release has Story mode. Later iOS releases add chapter sele
 
 ## 安装与平台状态 / Installation and platform status
 
-- **Windows x64** — EXE 和无密码 ZIP 提供同一安装器。首次安装可导入支持的原版 IPA，推荐匹配 1.3.34 的 `vandal.marker`。覆盖升级可留空资源来源。旧版 IPA 的验收范围见 [兼容表](https://github.com/SomJsA/HyperHLE_ds_compat-pc/blob/20261208-r6/ADAPTATION-STATUS.md)。  
-  The EXE and password-free ZIP contain the same installer. First-time setup accepts a supported original IPA or the recommended 1.3.34 `vandal.marker`. Existing users can leave the resource field blank when upgrading. See the [compatibility matrix](https://github.com/SomJsA/HyperHLE_ds_compat-pc/blob/20261208-r6/ADAPTATION-STATUS.md) for legacy IPA coverage.
+- **Windows x64** — EXE 和无密码 ZIP 提供同一安装器。首次安装可导入支持的原版 IPA，推荐匹配 1.3.34 的 [`vandal.marker`](如何获得vandal.marker.md)。覆盖升级可留空资源来源。旧版 IPA 的验收范围见 [兼容表](https://github.com/SomJsA/HyperHLE_ds_compat-pc/blob/20261208-r6/ADAPTATION-STATUS.md)。  
+  The EXE and password-free ZIP contain the same installer. First-time setup accepts a supported original IPA or the recommended 1.3.34 [`vandal.marker`](如何获得vandal.marker.md). Existing users can leave the resource field blank when upgrading. See the [compatibility matrix](https://github.com/SomJsA/HyperHLE_ds_compat-pc/blob/20261208-r6/ADAPTATION-STATUS.md) for legacy IPA coverage.
 - **Android ARM64** — DATA 使用原版纹理，HD 内置 4× 高清纹理。两个包使用同一应用 ID，选择一个安装。折叠屏和挖孔屏待专项验证。  
   DATA uses the original textures. HD includes 4× textures. Both share the same app ID, so choose one to install. Foldables and display cutouts still need dedicated testing.
 - **iOS／iPadOS** — 未签名 DATA IPA 需要签名侧载。Duo 实验性支持在按下 Play 时锁定画幅，翻盖后等比显示，必要时留边。实体 Duo 与 iPad 待测。  
   The unsigned DATA IPA requires signing and sideloading. Experimental Duo support locks the aspect ratio at Play and scales to fit after folding, adding bars when needed. Physical Duo and iPad testing is pending.
 - **Linux x86_64** — 提供 DEB 和便携 tar.gz。测试覆盖 Debian VM 和软件渲染，原生 GPU 与 Wayland 待测。  
   Available as a DEB and a portable tar.gz. Tests covered a Debian VM and software rendering. Native GPU and Wayland testing is pending.
-- **macOS Apple Silicon** — 解压 ZIP，首次使用请自备原版 1.3.34 IPA 或兼容 marker。该 App 采用 ad-hoc 签名，未做公证。Retina 2× 和实体键鼠待测。  
-  Extract the ZIP and bring your own original 1.3.34 IPA or compatible marker for first-time setup. The app is ad hoc signed and unnotarized. Retina 2× and physical keyboard/mouse input remain untested.
+- **macOS Apple Silicon** — 解压 ZIP，首次使用请自备原版 1.3.34 IPA 或兼容 [marker](如何获得vandal.marker.md)。该 App 采用 ad-hoc 签名，未做公证。Retina 2× 和实体键鼠待测。  
+  Extract the ZIP and bring your own original 1.3.34 IPA or compatible [marker](如何获得vandal.marker.md) for first-time setup. The app is ad hoc signed and unnotarized. Retina 2× and physical keyboard/mouse input remain untested.
 - **Windows ARM64、Linux ARM64、Mac Intel** — 桌面源码仓库保留此前的 R0.9 RC1 历史发布，上方下载表列出此次实际提供的架构。  
   The desktop source repository retains the older R0.9 RC1 release. The download table lists the architectures currently available.
 
 PC R6 之后，旧版 IPA 仍可通过 Issue 或发布帖评论提交适配请求。逐版专项回归与处理时间以实际安排为准。  
 Legacy IPA compatibility requests remain welcome through Issues and release comments. Dedicated regression coverage and turnaround depend on the request.
 
-## marker 与高清资源 / Marker and HD resources
+## [marker](如何获得vandal.marker.md) 与高清资源 / [Marker](如何获得vandal.marker.md) and HD resources
 
-以下镜像均包含 PC 安装所需的 `vandal.marker`、高清纹理以及最适配的 IPA 版本。已有旧 marker 可以继续沿用。
+以下镜像均包含 PC 安装所需的 [`vandal.marker`](如何获得vandal.marker.md)、高清纹理以及最适配的 IPA 版本。已有旧 [marker](如何获得vandal.marker.md) 可以继续沿用。
 
-All mirrors below include `vandal.marker` for PC installation, HD textures, and the best-suited IPA version. Existing marker files can continue to be used.
+All mirrors below include [`vandal.marker`](如何获得vandal.marker.md) for PC installation, HD textures, and the best-suited IPA version. Existing [marker](如何获得vandal.marker.md) files can continue to be used.
 
 | 镜像 / Mirror | 链接 / Link | 访问信息 / Access |
 | --- | --- | --- |
@@ -173,7 +173,7 @@ All five platforms now offer frame-rate controls alongside Smart, Original 3:2 a
 
 | 平台 / Platform | R8 实测 / R8 test coverage |
 | --- | --- |
-| Windows x64 | 验证 iOS DATA、Android DATA 和 HD、原版 IPA 与 marker 导入。进入第一章并冷启复测。 / Verified imports from iOS DATA, both APKs, the original IPA and marker. Reached Chapter 1 and repeated a cold start. |
+| Windows x64 | 验证 iOS DATA、Android DATA 和 HD、原版 IPA 与 [marker](如何获得vandal.marker.md) 导入。进入第一章并冷启复测。 / Verified imports from iOS DATA, both APKs, the original IPA and [marker](如何获得vandal.marker.md). Reached Chapter 1 and repeated a cold start. |
 | Android ARM64 | 一加 PJE110 直装 DATA 到难度页。同运行库测试版进第七章，验证暂停和继续。 / On OnePlus PJE110, a clean DATA install reached difficulty selection. A test build with the same native libraries reached Chapter 7 and passed pause and resume. |
 | iOS／iPadOS ARM64 | R8 0.92（96）已发布。iPhone SE 3 直装验证到启动器，使用 LiveContainer 3.8.15 已进入游戏并确认有声音。实机高刷未测。 / R8 0.92 (96) is live. On iPhone SE 3, a direct install reached the launcher and LiveContainer 3.8.15 reached gameplay with audio. High-refresh hardware remains untested. |
 | Linux x86_64 | Xvfb 虚拟显示下用便携版读档进关。实体高刷未测。 / Loaded a save into gameplay with the portable build under Xvfb. No physical high-refresh test. |
