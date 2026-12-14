@@ -1,21 +1,31 @@
 # 死亡空间移动版 · 跨平台复原计划
 **Dead Space Mobile: Restored**
 
-基于 iOS 1.3.34 原版的非官方兼容项目。**R7.1 公开测试版**保留 R7 的全画幅渲染，修复旧存档导致游戏菜单与高清字幕语言不一致的问题。章节选择会按可用宽度排列完整卡片。iOS 版通过静态 ARM64 转译运行，无需 JIT。
+基于 iOS 1.3.34 原版的非官方兼容项目。**R8 公开测试版**新增帧率选项和调试帧转储，改善部分菜单切换、进关停顿和宽屏布局。iOS 版采用静态 ARM64 转译，无需 JIT。
 
-An unofficial compatibility project for the original iOS 1.3.34 release. **R7.1 Public Beta** keeps R7’s full-frame rendering, fixes a language mismatch between game menus and HD subtitles with existing saves, and fits whole chapter cards to the available width. The iOS build uses static ARM64 translation and runs without JIT.
+An unofficial compatibility project for the original iOS 1.3.34 release. **R8 Public Beta** adds frame-rate controls and a frame dump for debugging, reduces some menu and level-loading stalls, and improves widescreen layouts. The iOS build uses static ARM64 translation and runs without JIT.
 
 ## 下载 / Downloads
 
-| 平台 / Platform | 发布页 / Releases | 源码 / Source | R7.1 实测 / R7.1 tests |
+| 平台 / Platform | 发布页 / Releases | 公开源码 / Public source | R8 实测与进度 / R8 test status |
 | --- | --- | --- | --- |
-| Windows x64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-pc) | 实测安装与覆盖升级、旧中文存档切英文、1／2／4 张选章与鼠标、方向键和模拟手柄。 / Install and upgrade, Chinese saves in English, one-, two- and four-card pages, mouse, arrow keys and virtual controller. |
-| Android ARM64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-android) | 小米平板实测 DATA 和 HD。中英自动、手选法语，HD 实测 4× 纹理、2／4 张选章和第一章英文菜单。 / Xiaomi tablet, DATA and HD. Automatic Chinese and English, French override, 4× textures, two- and four-card pages and English Chapter 1 menus. |
-| iOS／iPadOS ARM64 | [Releases](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases) | [Source](https://github.com/SomJsA/DeadSpaceLegacy-iOS) | SE 3 真机实测中英文、恢复自动、横屏 6 页和竖屏 17 页。本轮未复测 iPad 和 Duo。 / Physical SE 3, Chinese and English, reset to Auto, six landscape and 17 portrait pages. No iPad or Duo retest. |
-| Linux x86_64 | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) | WSL 和 Xvfb 实测便携版中英法菜单、超宽屏 5 页、第四张选中与跨页，已核 DEB 内容。 / Portable build under WSL and Xvfb, Chinese, English and French menus, five ultrawide pages, fourth-card selection and keyboard paging. DEB contents verified. |
-| macOS Apple Silicon | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) | M1 实测自动中文与手选中英法文，17 张卡片分 5 页，点箭头和模拟方向键均可翻页。应用使用本机签名，未经公证。 / On M1, automatic Chinese and manual Chinese, English and French. All 17 cards fit on five pages. On-screen arrows and simulated direction keys worked. Ad hoc signed and unnotarized. |
+| Windows x64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-pc) | 验证 iOS DATA、Android DATA 和 HD、原版 IPA 与 marker 导入。进入第一章并冷启复测。 / Verified imports from iOS DATA, both APKs, the original IPA and marker. Reached Chapter 1 and repeated a cold start. |
+| Android ARM64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-android) | 一加 PJE110 直装 DATA 到难度页。同运行库测试版进第七章，验证暂停和继续。 / On OnePlus PJE110, a clean DATA install reached difficulty selection. A test build with the same native libraries reached Chapter 7 and passed pause and resume. |
+| iOS／iPadOS ARM64 | [Releases](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases) | [Source](https://github.com/SomJsA/DeadSpaceLegacy-iOS) | iOS R8 仍在测试。SE 3 直装打开了启动器。LiveContainer 已导入，因本机尚未配置 JITLess 签名，未进入游戏。 / R8 pending. Direct install reached the launcher on iPhone SE 3. LiveContainer imported the app, but its JITLess signing setup blocked launch on this device. |
+| Linux x86_64 | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) | Xvfb 虚拟显示下用便携版读档进关。实体高刷未测。 / Loaded a save into gameplay with the portable build under Xvfb. No physical high-refresh test. |
+| macOS Apple Silicon | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) | M1 进关、暂停和继续。临时签名，未经公证，未接高刷屏。 / Gameplay, pause and resume on M1. Ad hoc signed, not notarized. No high-refresh display attached. |
 
 [报告问题 / Report an issue](https://github.com/SomJsA/DeadSpaceMobile-Restored/issues/new/choose)
+
+## R8 使用提示 / R8 notes
+
+升级前请备份存档。Windows 安装器和启动器可直接读取本项目带数据的 iOS IPA 或 Android DATA、HD APK，只导入校验通过的原版游戏。Windows 高清纹理仍需 `vandal.marker`。下载请使用各平台 Releases 中的安装包，公开源码快照可能早于发行构建。
+
+建议先使用智能分辨率。部分场景仍有加载停顿。帧率上限、屏幕刷新率和游戏实际生成的新帧数可能不同。我们在一加 120 Hz 模式下观察到触控期间系统图层投递接近 120 次/秒，静置时可能回到 60。欢迎报告机型、系统、分辨率、帧率设置和复现场景。
+
+Back up your saves before updating. The Windows installer and launcher can import the verified original game directly from this project's iOS DATA IPA or Android DATA or HD APK. Windows HD textures still require `vandal.marker`. Download the packages under Releases. The public source snapshots may predate the binaries.
+
+Try Smart resolution first. Some loading stalls remain. A frame cap, screen refresh rate and the number of distinct frames the game produces can differ. On a OnePlus in 120 Hz mode, system layer submissions approached 120 per second during touch input and could fall back to 60 when idle. Please include your device, OS, resolution, frame-rate setting and scene in reports.
 
 ## R7.1 语言与选章 / Language and chapter selection
 
@@ -40,9 +50,6 @@ Chapter Select includes 17 entries counting the tram rides. Each page advances b
 Windows 5:6 on the left, iPhone SE 3 in portrait on the right. Each capture retains its original aspect ratio.
 
 ![Android 4:3 · 第一章标志 / Android 4:3 Chapter 1 logo](media/r7-android-4x3.jpg)
-
-**下一个大版本将聚焦更高帧率。**  
-**The next major release will focus on higher frame rates.**
 
 ## 游戏内画面对照 / In-game visual comparisons
 
