@@ -1,63 +1,38 @@
 # 死亡空间移动版 · 跨平台复原计划
 **Dead Space Mobile: Restored**
 
-基于 iOS 1.3.34 原版的非官方兼容项目。**R8 公开测试版**新增帧率选项和调试帧转储，改善部分菜单切换、进关停顿和宽屏布局。iOS 版采用静态 ARM64 转译，无需 JIT。
+基于原版 iOS 1.3.34 的非官方复原项目。在 Windows、Android、iOS / iPadOS、Linux 和 macOS 上体验 iOS 版的材质、额外模式和独有武器。
 
-An unofficial compatibility project for the original iOS 1.3.34 release. **R8 Public Beta** adds frame-rate controls and a frame dump for debugging, reduces some menu and level-loading stalls, and improves widescreen layouts. The iOS build uses static ARM64 translation and runs without JIT.
+An unofficial restoration based on version 1.3.34 of the original iOS game. Play with the iOS edition’s textures, extra modes and exclusive weapon on Windows, Android, iOS / iPadOS, Linux and macOS.
 
-## 下载 / Downloads
+## 使用提示 / Before you download
 
-| 平台 / Platform | 发布页 / Releases | 公开源码 / Public source | R8 实测与进度 / R8 test status |
-| --- | --- | --- | --- |
-| Windows x64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-pc) | 验证 iOS DATA、Android DATA 和 HD、原版 IPA 与 marker 导入。进入第一章并冷启复测。 / Verified imports from iOS DATA, both APKs, the original IPA and marker. Reached Chapter 1 and repeated a cold start. |
-| Android ARM64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-android) | 一加 PJE110 直装 DATA 到难度页。同运行库测试版进第七章，验证暂停和继续。 / On OnePlus PJE110, a clean DATA install reached difficulty selection. A test build with the same native libraries reached Chapter 7 and passed pause and resume. |
-| iOS／iPadOS ARM64 | [Releases](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases) | [Source](https://github.com/SomJsA/DeadSpaceLegacy-iOS) | R8 0.92（96）已发布。iPhone SE 3 直装验证到启动器，使用 LiveContainer 3.8.15 已进入游戏并确认有声音。实机高刷未测。 / R8 0.92 (96) is live. On iPhone SE 3, a direct install reached the launcher and LiveContainer 3.8.15 reached gameplay with audio. High-refresh hardware remains untested. |
-| Linux x86_64 | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) | Xvfb 虚拟显示下用便携版读档进关。实体高刷未测。 / Loaded a save into gameplay with the portable build under Xvfb. No physical high-refresh test. |
-| macOS Apple Silicon | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) | M1 进关、暂停和继续。临时签名，未经公证，未接高刷屏。 / Gameplay, pause and resume on M1. Ad hoc signed, not notarized. No high-refresh display attached. |
+- **升级前请备份存档。** 请从下表的 Releases 下载安装包，公开源码快照可能稍早。首次游玩建议使用智能分辨率。  
+  **Back up your saves before updating.** Get the installer from Releases below. Public source snapshots may lag behind. Start with Smart resolution.
+- **Windows** 可导入原版 IPA、已有的 `vandal.marker`，或从本项目的 iOS DATA 和 Android DATA / HD 安装包提取原版游戏。高清纹理仍需 `vandal.marker`。  
+  **Windows** accepts the original IPA or `vandal.marker` and can extract verified original game data from this project’s iOS DATA and Android DATA / HD packages. HD textures still require `vandal.marker`.
+- **Android** 选择 DATA（原版纹理）或 HD（4× 纹理）其一。**iOS / iPadOS** 的 DATA IPA 需签名侧载，游戏采用静态 ARM64 转译，无需 JIT。  
+  **Android** users can choose DATA (original textures) or HD (4× textures). **iOS / iPadOS** users need to sign and sideload the DATA IPA. The game uses ahead-of-time ARM64 translation and runs without JIT.
 
 [报告问题 / Report an issue](https://github.com/SomJsA/DeadSpaceMobile-Restored/issues/new/choose)
 
-## R8 使用提示 / R8 notes
+## 下载 / Downloads
 
-升级前请备份存档。Windows 安装器和启动器可直接读取本项目带数据的 iOS IPA 或 Android DATA、HD APK，只导入校验通过的原版游戏。Windows 高清纹理仍需 `vandal.marker`。下载请使用各平台 Releases 中的安装包，公开源码快照可能早于发行构建。
+| 平台 / Platform | 发布页 / Releases | 公开源码 / Public source |
+| --- | --- | --- |
+| Windows x64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-pc) |
+| Android ARM64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-android) |
+| iOS／iPadOS ARM64 | [Releases](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases) | [Source](https://github.com/SomJsA/DeadSpaceLegacy-iOS) |
+| Linux x86_64 | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
+| macOS Apple Silicon | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
 
-建议先使用智能分辨率。部分场景仍有加载停顿。帧率上限、屏幕刷新率和游戏实际生成的新帧数可能不同。我们在一加 120 Hz 模式下观察到触控期间系统图层投递接近 120 次/秒，静置时可能回到 60。欢迎报告机型、系统、分辨率、帧率设置和复现场景。
+## iOS 版独有内容与画面对照 / iOS exclusives and visual comparisons
 
-Back up your saves before updating. The Windows installer and launcher can import the verified original game directly from this project's iOS DATA IPA or Android DATA or HD APK. Windows HD textures still require `vandal.marker`. Download the packages under Releases. The public source snapshots may predate the binaries.
-
-Try Smart resolution first. Some loading stalls remain. A frame cap, screen refresh rate and the number of distinct frames the game produces can differ. On a OnePlus in 120 Hz mode, system layer submissions approached 120 per second during touch input and could fall back to 60 when idle. Please include your device, OS, resolution, frame-rate setting and scene in reports.
-
-## R7.1 语言与选章 / Language and chapter selection
-
-启动器提供中英文。初次使用会读取系统语言。游戏菜单和高清字幕可用的语言取决于原版数据。更新会保留手动选择。如果切换系统语言后显示仍不对，请把启动器和游戏语言都切回自动，再启动游戏。无需删除存档。
-
-章节和列车段共 17 项。每页能放几张完整卡片，就按几张翻页。以 iPhone SE（第 3 代）横屏为例，第一页为第 1 至 3 章，第二页从矿区列车开始，第六页显示第 11、12 章。桌面端还有一处已知的翻译遗漏，英文界面下方向键提示图上的「选择」仍显示中文。
-
-The launcher supports Chinese and English and follows the system on first use. Available game and subtitle languages depend on the original data. Updates preserve manual choices. If a system language change has no effect, set both launcher and game language preferences back to Auto and start the game again. You can keep your saves.
-
-Chapter Select includes 17 entries counting the tram rides. Each page advances by the number of complete cards that fit. On an iPhone SE (3rd generation) in landscape, the first page shows Chapters 1–3, the second starts with Mines Tram, and the sixth shows Chapters 11 and 12. One desktop label is still untranslated. The arrow-key prompt shows 选择 (Select) even in English.
-
-## R7 全画幅实拍 / R7 full-frame captures
-
-![Windows 21:9（1680×720）· 第一章开场 / Windows 21:9 opening](media/r7-windows-21x9.jpg)
-
-<p>
-  <img src="media/r7-windows-5x6.jpg" alt="Windows 5:6（640×768）· 第二章局内 / Windows 5:6 gameplay" width="275">
-  <img src="media/r7-ios-se3-portrait.jpg" alt="iPhone SE 3 真机竖屏（750×1334）· 主菜单 / iPhone SE 3 portrait main menu" width="275">
-</p>
-
-左下为 Windows 5:6，右侧为 iPhone SE 3 竖屏。图像按原画幅等比缩放。  
-Windows 5:6 on the left, iPhone SE 3 in portrait on the right. Each capture retains its original aspect ratio.
-
-![Android 4:3 · 第一章标志 / Android 4:3 Chapter 1 logo](media/r7-android-4x3.jpg)
-
-## 游戏内画面对照 / In-game visual comparisons
+### 尸变体材质 / Necromorph textures
 
 两张图中，标为 **Reference** 的最左栏均为原版 Android 材质，其余栏为 iOS 材质。Android 截图的具体版本和画质设置尚未确认，各栏的取帧和镜头角度也不同。
 
 In both comparisons, the leftmost panel labeled **Reference** shows textures from the original Android edition. The remaining panels show iOS textures. The exact Android build and graphics settings are unconfirmed, and the frames and camera angles differ.
-
-### 尸变体材质 / Necromorph textures
 
 ![尸变体材质 · 左为 Android，中间和右侧为 iOS / Necromorph textures, Android on the left and iOS in the other two panels](media/Dead-Space-textures-combat.png)
 
@@ -93,10 +68,10 @@ The original Android release has Story mode. Later iOS releases add chapter sele
   The unsigned DATA IPA requires signing and sideloading. Experimental Duo support locks the aspect ratio at Play and scales to fit after folding, adding bars when needed. Physical Duo and iPad testing is pending.
 - **Linux x86_64** — 提供 DEB 和便携 tar.gz。测试覆盖 Debian VM 和软件渲染，原生 GPU 与 Wayland 待测。  
   Available as a DEB and a portable tar.gz. Tests covered a Debian VM and software rendering. Native GPU and Wayland testing is pending.
-- **macOS Apple Silicon** — 解压 ZIP，首次使用请自备原版 1.3.34 IPA 或兼容 marker。R7 的 App 采用 ad-hoc 签名，未做公证。Retina 2× 和实体键鼠待测。  
-  Extract the ZIP and bring your own original 1.3.34 IPA or compatible marker for first-time setup. The R7 app is ad hoc signed and unnotarized. Retina 2× and physical keyboard/mouse input remain untested.
-- **Windows ARM64、Linux ARM64、Mac Intel** — 桌面源码仓库保留此前的 R0.9 RC1 历史发布，R7 下载表列出此次实际提供的架构。  
-  The desktop source repository retains the older R0.9 RC1 release. The download table lists the architectures shipped in R7.
+- **macOS Apple Silicon** — 解压 ZIP，首次使用请自备原版 1.3.34 IPA 或兼容 marker。该 App 采用 ad-hoc 签名，未做公证。Retina 2× 和实体键鼠待测。  
+  Extract the ZIP and bring your own original 1.3.34 IPA or compatible marker for first-time setup. The app is ad hoc signed and unnotarized. Retina 2× and physical keyboard/mouse input remain untested.
+- **Windows ARM64、Linux ARM64、Mac Intel** — 桌面源码仓库保留此前的 R0.9 RC1 历史发布，上方下载表列出此次实际提供的架构。  
+  The desktop source repository retains the older R0.9 RC1 release. The download table lists the architectures currently available.
 
 PC R6 之后，旧版 IPA 仍可通过 Issue 或发布帖评论提交适配请求。逐版专项回归与处理时间以实际安排为准。  
 Legacy IPA compatibility requests remain welcome through Issues and release comments. Dedicated regression coverage and turnaround depend on the request.
@@ -193,6 +168,23 @@ All five platforms now offer frame-rate controls alongside Smart, Original 3:2 a
 | **iOS / iPadOS** | 新装默认 60 FPS，可选 120 FPS 或无上限。调试菜单可连续保存 32 帧。<br>Fresh installs default to 60 FPS. Options include 120 FPS, uncapped rendering and a 32-frame capture for debugging. |
 | **macOS / Linux** | 减少退出选项页时重复读取和保存造成的停顿，修复英文章节标题重复。<br>Reduced stalls when leaving Options and fixed duplicate English chapter titles. |
 
+<details>
+<summary>各平台实测 / Platform test results</summary>
+
+| 平台 / Platform | R8 实测 / R8 test coverage |
+| --- | --- |
+| Windows x64 | 验证 iOS DATA、Android DATA 和 HD、原版 IPA 与 marker 导入。进入第一章并冷启复测。 / Verified imports from iOS DATA, both APKs, the original IPA and marker. Reached Chapter 1 and repeated a cold start. |
+| Android ARM64 | 一加 PJE110 直装 DATA 到难度页。同运行库测试版进第七章，验证暂停和继续。 / On OnePlus PJE110, a clean DATA install reached difficulty selection. A test build with the same native libraries reached Chapter 7 and passed pause and resume. |
+| iOS／iPadOS ARM64 | R8 0.92（96）已发布。iPhone SE 3 直装验证到启动器，使用 LiveContainer 3.8.15 已进入游戏并确认有声音。实机高刷未测。 / R8 0.92 (96) is live. On iPhone SE 3, a direct install reached the launcher and LiveContainer 3.8.15 reached gameplay with audio. High-refresh hardware remains untested. |
+| Linux x86_64 | Xvfb 虚拟显示下用便携版读档进关。实体高刷未测。 / Loaded a save into gameplay with the portable build under Xvfb. No physical high-refresh test. |
+| macOS Apple Silicon | M1 进关、暂停和继续。临时签名，未经公证，未接高刷屏。 / Gameplay, pause and resume on M1. Ad hoc signed, not notarized. No high-refresh display attached. |
+
+建议先使用智能分辨率。部分场景仍有加载停顿。帧率上限、屏幕刷新率和游戏实际生成的新帧数可能不同。我们在一加 120 Hz 模式下观察到触控期间系统图层投递接近 120 次/秒，静置时可能回到 60。欢迎报告机型、系统、分辨率、帧率设置和复现场景。
+
+Try Smart resolution first. Some loading stalls remain. A frame cap, screen refresh rate and the number of distinct frames the game produces can differ. On a OnePlus in 120 Hz mode, system layer submissions approached 120 per second during touch input and could fall back to 60 when idle. Please include your device, OS, resolution, frame-rate setting and scene in reports.
+
+</details>
+
 **实测 / Measured on Windows** — R8 开发期间，同一台电脑进入第一章时，选章路径的最慢一帧从 1.15 秒降到 0.84 秒，剧情路径从 1.70 秒降到 0.95 秒。这两组数值衡量单帧停顿，不代表总加载时间。
 
 During R8 development, the longest frame entering Chapter 1 on the same PC dropped from **1.15s to 0.84s** via Chapter Select and from **1.70s to 0.95s** via Story. Each number measures a single frame. They do not measure total loading time.
@@ -205,7 +197,17 @@ R6 的重点是让 Windows 能运行更多版本的原版 IPA。R7 把全画幅�
 
 R6 expanded support for original iOS game builds on Windows. R7 brought full-frame rendering to all five platforms. An ultrawide monitor reveals more of the scene on either side, while an upright iPhone gives you a taller view.
 
-![Windows 21:9 第一章开场 / Chapter 1 on Windows at 21:9](media/r7-windows-21x9.jpg)
+![Windows 21:9（1680×720）· 第一章开场 / Windows 21:9 opening](media/r7-windows-21x9.jpg)
+
+<p>
+  <img src="media/r7-windows-5x6.jpg" alt="Windows 5:6（640×768）· 第二章局内 / Windows 5:6 gameplay" width="275">
+  <img src="media/r7-ios-se3-portrait.jpg" alt="iPhone SE 3 真机竖屏（750×1334）· 主菜单 / iPhone SE 3 portrait main menu" width="275">
+</p>
+
+左下为 Windows 5:6，右侧为 iPhone SE 3 竖屏。图像按原画幅等比缩放。  
+Windows 5:6 on the left, iPhone SE 3 in portrait on the right. Each capture retains its original aspect ratio.
+
+![Android 4:3 · 第一章标志 / Android 4:3 Chapter 1 logo](media/r7-android-4x3.jpg)
 
 - **12-12 · R7** — Windows 修复开场标志变形和远景异常，Android 默认启用全画幅，iOS 支持真正的竖屏游玩和实验性 Duo 内外屏切换。Apple Silicon Mac 和 Linux x86-64 加入公开测试。  
   Windows fixed stretched opening logos and distant scenery. Android enabled full-frame rendering by default. iOS added portrait gameplay and experimental Duo display switching. Public betas arrived for Apple Silicon Macs and x86-64 Linux.
@@ -222,6 +224,19 @@ R6 expanded support for original iOS game builds on Windows. R7 brought full-fra
 | R7.1 | [Windows R7.1](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261212-r7.1) · [Android R7.1](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261212-r7.1) · [iOS 0.91.1R7.1](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91.1R7.1) · [Mac / Linux R7.1](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases/tag/20261212-r7.1-desktop) |
 | R7.2 | [Android R7.2](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261213-r7.2) · [iOS 0.91.2R7.2](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91.2R7.2) |
 | R7.3 | [iOS 0.91.3R7.3](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91.3R7.3) |
+
+<details>
+<summary>R7.1 语言与选章 / Language and chapter selection</summary>
+
+启动器提供中英文。初次使用会读取系统语言。游戏菜单和高清字幕可用的语言取决于原版数据。更新会保留手动选择。如果切换系统语言后显示仍不对，请把启动器和游戏语言都切回自动，再启动游戏。无需删除存档。
+
+章节和列车段共 17 项。每页能放几张完整卡片，就按几张翻页。以 iPhone SE（第 3 代）横屏为例，第一页为第 1 至 3 章，第二页从矿区列车开始，第六页显示第 11、12 章。桌面端还有一处已知的翻译遗漏，英文界面下方向键提示图上的「选择」仍显示中文。
+
+The launcher supports Chinese and English and follows the system on first use. Available game and subtitle languages depend on the original data. Updates preserve manual choices. If a system language change has no effect, set both launcher and game language preferences back to Auto and start the game again. You can keep your saves.
+
+Chapter Select includes 17 entries counting the tram rides. Each page advances by the number of complete cards that fit. On an iPhone SE (3rd generation) in landscape, the first page shows Chapters 1–3, the second starts with Mines Tram, and the sixth shows Chapters 11 and 12. One desktop label is still untranslated. The arrow-key prompt shows 选择 (Select) even in English.
+
+</details>
 
 ## 更早的版本 / Earlier releases
 
