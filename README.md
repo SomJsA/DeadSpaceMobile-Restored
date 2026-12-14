@@ -161,3 +161,141 @@ Include the following information in your report.
 欢迎携带无法适配的 IPA 版本提交反馈；请不要在 Issue 中上传游戏资源、个人存档或签名凭据。
 
 IPA compatibility reports are welcome. Please do not upload game resources, personal saves, or signing credentials to Issues.
+
+---
+
+## 开发日志 / Development log
+
+日期按香港时间（UTC+8）列出，年份均为 2026。公开版本采用 GitHub 发布日，部分标签沿用较早的构建日期。下方另列早期交付与开发记录。
+
+Dates use Hong Kong time (UTC+8) and refer to 2026. Public releases are dated by GitHub publication. Some tags carry an earlier build date. Early deliveries and development milestones are listed separately.
+
+[各平台下载 / Downloads](#下载--downloads) · [资源镜像 / Mirrors](#marker-与高清资源--marker-and-hd-resources) · [反馈问题 / Report an issue](https://github.com/SomJsA/DeadSpaceMobile-Restored/issues/new/choose)
+
+### 2026-12-14 · R8 — 高帧率与更短的等待 / Higher frame rates, shorter waits
+
+R7 让镜头看得更宽，R8 让菜单也跟上了。下面两张图来自同一个 747 × 320 的 Linux 窗口。修复前，音量条和语言选项挤在左边。修复后，它们与标题框居中对齐。
+
+R7 widened the view. In R8, the menus caught up. These two shots show the same 747 × 320 Linux window. Watch the volume sliders and language selector move back under the Options header.
+
+| 修复前 / Before | 修复后 / After |
+| :---: | :---: |
+| ![选项偏左 / Options shifted left](media/r8-options-before.png) | ![选项居中 / Options centered](media/r8-options-after.png) |
+
+五端都增加了帧率选项，统一了智能分辨率、原味 3:2 和自定义模式。实际帧率取决于场景、硬件和系统策略。
+
+All five platforms now offer frame-rate controls alongside Smart, Original 3:2 and Custom resolution modes. Actual frame rates vary by scene, hardware and system settings.
+
+| 平台 / Platform | 这一版改了什么 / What changed |
+| --- | --- |
+| **Windows** | 缩短选章和剧情进关时的停顿，改善商店与工作台卡顿。可从本项目带数据的 IPA 或 APK 导入游戏。<br>Reduced stalls when entering a chapter, opening the shop or using the bench. You can now import game data from this project’s bundled IPA or APK. |
+| **Android** | 改善主菜单切换，修复加载提示遮挡，以及关闭高清文字后用系统返回键暂停、再点继续仍卡在暂停页的问题。<br>Smoothed menu transitions, fixed clipped loading tips and resolved a pause loop triggered by Android Back with HD text off. |
+| **iOS / iPadOS** | 新装默认 60 FPS，可选 120 FPS 或无上限。调试菜单可连续保存 32 帧。<br>Fresh installs default to 60 FPS. Options include 120 FPS, uncapped rendering and a 32-frame capture for debugging. |
+| **macOS / Linux** | 减少退出选项页时重复读取和保存造成的停顿，修复英文章节标题重复。<br>Reduced stalls when leaving Options and fixed duplicate English chapter titles. |
+
+**实测 / Measured on Windows** — R8 开发期间，同一台电脑进入第一章时，选章路径的最慢一帧从 1.15 秒降到 0.84 秒，剧情路径从 1.70 秒降到 0.95 秒。这两组数值衡量单帧停顿，不代表总加载时间。
+
+During R8 development, the longest frame entering Chapter 1 on the same PC dropped from **1.15s to 0.84s** via Chapter Select and from **1.70s to 0.95s** via Story. Each number measures a single frame. They do not measure total loading time.
+
+[Windows](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261214-r8) · [Android](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261214-r8) · [iOS / iPadOS](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.92R8) · [macOS / Linux](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases/tag/20261214-r8-desktop)
+
+### 2026-12-12 – 12-13 · R6 → R7.3 — 从兼容原版到适配屏幕 / From compatibility to full-frame rendering
+
+R6 的重点是让 Windows 能运行更多版本的原版 IPA。R7 把全画幅渲染带到五个平台。21:9 显示器能看到镜头两侧更多场景，竖握 iPhone 时则能看到更多上下空间。
+
+R6 expanded support for original iOS game builds on Windows. R7 brought full-frame rendering to all five platforms. An ultrawide monitor reveals more of the scene on either side, while an upright iPhone gives you a taller view.
+
+![Windows 21:9 第一章开场 / Chapter 1 on Windows at 21:9](media/r7-windows-21x9.jpg)
+
+- **12-12 · R7** — Windows 修复开场标志变形和远景异常，Android 默认启用全画幅，iOS 支持真正的竖屏游玩和实验性 Duo 内外屏切换。Apple Silicon Mac 和 Linux x86-64 加入公开测试。  
+  Windows fixed stretched opening logos and distant scenery. Android enabled full-frame rendering by default. iOS added portrait gameplay and experimental Duo display switching. Public betas arrived for Apple Silicon Macs and x86-64 Linux.
+- **12-12 · R7.1** — 启动器和高清字幕默认跟随系统语言，章节卡片按可用宽度分页。  
+  The launcher and HD subtitles now follow the system language by default. Chapter selection adjusts the number of cards per page to fit the screen.
+- **12-12 iOS · 12-13 Android · R7.2** — Android 增加 APK v3 签名，改善部分定制系统安装兼容性，修正版本号。iOS 修复关闭高级光影后的崩溃和黑屏。  
+  Android added APK v3 signing for better installer compatibility and corrected the displayed version. iOS fixed crashes and black screens with advanced lighting off.
+- **12-13 · R7.3 · iOS** — 修复 LiveContainer 中音乐、语音和音效全部消失的问题，已在 LiveContainer 3.8.15 上验证。  
+  Restored music, dialogue and sound effects in LiveContainer. Tested with LiveContainer 3.8.15.
+
+| 版本 / Release | GitHub |
+| --- | --- |
+| R7 | [Windows R7](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261211-r7) · [Android R7](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261211-r7) · [iOS 0.91R7](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91R7) · [Mac / Linux R7](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases/tag/20261211-r7-desktop-beta1) |
+| R7.1 | [Windows R7.1](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261212-r7.1) · [Android R7.1](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261212-r7.1) · [iOS 0.91.1R7.1](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91.1R7.1) · [Mac / Linux R7.1](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases/tag/20261212-r7.1-desktop) |
+| R7.2 | [Android R7.2](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261213-r7.2) · [iOS 0.91.2R7.2](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91.2R7.2) |
+| R7.3 | [iOS 0.91.3R7.3](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91.3R7.3) |
+
+## 更早的版本 / Earlier releases
+
+| 发布日期 · 香港时间 / Date · HKT | 平台与版本 / Release | 更新 / Highlights |
+| --- | --- | --- |
+| 12-10 | [iOS 0.89-F3-R7-60FPS](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/ios-v0.89-F3-R7-60FPS) · 预发布 / Preview | iOS 提前引入 R7 的全画幅渲染，开始实验性支持 Duo 内外屏切换。<br>Early access to R7 aspect-ratio support and experimental Duo display switching on iOS. |
+| 12-08 | [Windows R6](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261208-r6) | Windows 正式支持直接导入多种已验证的原版 IPA。不同版本分开保存进度，并修正旧版选档、暂停导航、高清文字方向和英文教程。<br>Windows gained direct import for a range of verified original IPAs, separate saves by game version, and fixes for slot selection, pause navigation, HD text orientation and English tutorials. |
+| 12-08 | [Windows R5.9](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261208-r5.9) · 预发布 / Preview | 改善旧 IPA 识别，减少已有便携资源时的重复安装提示。编辑器可按版本备份和还原存档，修正英文字幕换行及无重力教程。<br>Improved legacy IPA detection, reduced redundant setup prompts and added per-version save backup and restore. Fixed subtitle wrapping and zero-gravity hints. |
+| 12-07 | [iOS 0.85.1-R4](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/ios-v0.85.1-R4) | 调整 iOS 窗口与应用生命周期，处理 LiveContainer 启动即闪退的反馈。音频问题在后续 R7.3 修复。<br>Updated the iOS app lifecycle to address launch crashes in LiveContainer. The separate audio fix arrived in R7.3. |
+| 12-06 | [iOS 0.85-R4](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/ios-v0.85-R4) | 推出带 1.3.34 游戏数据的免 JIT 测试包，使用静态 ARM64 转译。未签名 IPA 仍需自行签装。<br>The DATA build bundled 1.3.34 and used ahead-of-time ARM64 translation. No JIT was required. The IPA still needed signing. |
+| 11-30 | [Windows R5.7](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261130-r5.7) · 预发布 / Preview | 扩展旧 IPA 适配，调整菜单和加载页指针、两款 iPad 1.3.11 的画面方向、中英文按键提示和挣脱操作。<br>Expanded legacy IPA support with menu and loading-screen pointer fixes, orientation changes for two iPad 1.3.11 builds, bilingual prompts and revised escape controls. |
+| 11-27 | [Android R5.3](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261127-r5.3) · 预发布 / Preview | 试验 USB 和蓝牙手柄。支持八项动作重映射、冲突按键交换和恢复默认。发布时仍待实体手柄验证。<br>Experimental USB and Bluetooth controller support added eight remappable actions, binding swaps and reset. Physical controller testing was still pending. |
+| 11-25 | [Windows R5.1](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261125-r5.1) · [Android R5.2](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261125-r5.2) | 修复可重建纹理缓存持续增长的问题。Windows 上限为 2 GiB，Android 为 1.5 GiB。Android 还会回收高清贴图解包中断后的临时文件。<br>Bounded texture caches to 2 GiB on Windows and 1.5 GiB on Android. Android also cleans up interrupted HD texture extractions. |
+| 11-21 | [iOS 0.4.2-experimental](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/ios-v0.4.2-experimental) · 实验预发布 / Experimental | 公开保留自 11 月 3 日的 iPad ARM64 免 JIT 宿主，记录早期移植状态。<br>Published the experimental JIT-free iPad ARM64 host built on November 3 as a record of the early port. |
+| 11-17 | [Android R5.1](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261116-r5.1) | 游戏文字扩至中、英、法、德、意、韩、西七种语言，日语缺失内容回退到英文。修正暂停页与字幕设置的语言选择。<br>Added seven game-text languages in total, with English fallback for missing Japanese text. Aligned pause and subtitle settings with the selected languages. |
+| 11-15 | [Windows R5](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261115-r5) · [Android R5](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261115-r5) | 推进多语言高清文字。Windows 在首次启动时选择文字语言。Android 可单独选择启动器语言，让游戏内文字、章节、目标和字幕一起切换。<br>Windows offered a first-launch HD text language choice. Android separated launcher language from the language used for the game, chapter titles, objectives and subtitles. |
+| 11-15 | [Windows R4.9](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261115-r4.9-pre) · 预发布 / Preview | 继续验证不同 IPA 和多语言高清文字的组合。识别依据是包内程序及 Info.plist 的指纹，改名后仍可识别。<br>Tested more IPA and HD text combinations. Fingerprints of the internal executable and Info.plist allowed detection even after renaming a file. |
+| 11-14 | [Windows R4.1](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261112-r4.1) → [Windows R4.2](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261112-r4.2) · 预发布 / Previews | R4.1 试行旧 IPA 支持。完整开场测试发现输入增强误用 1.3.34 专属地址，R4.2 增加版本校验和原生触控回退，并修正 iPad 1.0.3 方向及开场黑面。<br>R4.1 introduced legacy IPA support. R4.2 guarded version-specific input hooks, restored native touch fallback and fixed iPad 1.0.3 orientation and opening-scene rendering. |
+| 11-13 | [Windows R4](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261112-r4) · [Android R4](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261112-r4) | 加入独立高级光影开关，修复开场黑面和部分缺失对白字幕。另修复 Windows 覆盖安装后启动报错、Android 触摸定位器重复显示。<br>Added a separate advanced lighting toggle, fixed opening-scene blackouts and restored missing dialogue cues. Fixed Windows upgrade crashes and a duplicate Android touch indicator. |
+| 11-12 | [Windows R3](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261112-r3) · [Android R3](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261112-r3) | Android 将侧向主副模式切换改为默认关闭，保留用户原选择。Windows 用 R2 原安装包启用 GitHub 更新入口，无需重复安装。<br>Android made tilt-based mode switching opt-in and retained existing preferences. Windows reused the R2 installer to activate GitHub update checks. |
+
+### 早期交付与开发记录 / Early deliveries and development milestones
+
+以下时间线依据项目发起人的回忆、本地交付记录和源码历史整理。早期 R13、R15 和 Sabotage 的编号属于旧开发线，与后来的 R1–R8 发行序列分开。
+
+This timeline draws on the project founder’s account, local delivery records and Git history. R13, R15 and the Sabotage builds used earlier numbering, separate from the later R1–R8 release series.
+
+- **2026-11-12 · R2** — 修复 Android 存档编辑器读取共享设置与空槽时报错，调整侧向切换灵敏度。Windows 修正手柄选择难度时的行高亮。  
+  Fixed Android save editor errors with shared settings and empty slots, adjusted tilt sensitivity and corrected difficulty highlighting with a controller on Windows.
+- **2026-11-12 · R1** — Windows、Android 统一使用 DEAD SPACE MOBILE 名称。Windows 安装器提高深色界面对比度，交付 EXE、ZIP 和 Android DATA、HD 两种 APK。  
+  Unified the DEAD SPACE MOBILE branding and improved Windows installer contrast. Deliveries included EXE and ZIP options for Windows and DATA and HD APKs for Android.
+- **2026-11-11 · DeadSpace: Sabotage R2** — 调整 Android 横向翻转确认，加入中英文启动器选择，校准部分开场对白时序，减少原版字幕与高清文字重叠。  
+  Revised Android rotation confirmation, added Chinese and English launcher choices, retimed opening dialogue and reduced overlapping stock and HD subtitles.
+- **2026-11-04 – 11-06 · PC R15** — 优化高频图形调用，制作 Windows 标准安装器和 3D 加速预览版。  
+  Optimized frequent graphics calls and prepared a standard Windows installer and a 3D acceleration preview.
+- **2026-11-01 – 11-03** — 支持运行时加载修订文字，保留原 IPA。11 月 3 日留下早期 iPad ARM64 免 JIT 构建。  
+  Revised game text could load at runtime while preserving the original IPA. An early JIT-free iPad ARM64 build followed on November 3.
+- **2026-10-31 · R13 之后 / After R13** — 修正 Windows 原生菜单导航与手柄输入。  
+  Fixed native menu navigation and controller input on Windows.
+- **2026-10-20 – 10-25** — 留下 Android 基线快照，随后修正小行星深度显示和 Windows 键盘操作。  
+  Recorded an Android baseline, then corrected asteroid depth rendering and Windows keyboard actions.
+
+- **2026-10-16 – 10-18 · 键鼠操作 / Keyboard and mouse** — 加入相对鼠标视角、鼠标视角与点击模式切换、Esc 暂停及按游戏帧节奏限帧。调整交互提示，并避免将画面缩放应用到离屏缓冲。  
+  Added relative mouse look, a switch between camera and cursor modes, Esc to pause and a frame cap paced by the game. Refined interaction prompts and kept display scaling off intermediate render targets.  
+  `5eb7a720` · `df75f37c` · `029dd577` · `76f3f8fb` · `a9895d0e`
+- **2026-10-12 – 10-13 · 画质实验 / Image quality experiments** — 为替换纹理生成多级缩略图，加入可选 CAS 锐化，支持导出带透明通道的纹理。  
+  Added optional mipmaps for replacement textures, an experimental CAS sharpening pass and texture exports that preserve transparency.  
+  `3715e4c8` · `1ea3cea9` · `9acb6ec5`
+- **2026-10-10 – 10-11 · 字体与输入 / Fonts and input** — 改善高 DPI 显示、不同文字系统的字体回退和替换字形映射。修正鼠标拖动后触点释放的位置，让键盘模拟摇杆达到与拖动相同的行程。  
+  Improved high-DPI handling, font fallback across scripts and glyph mapping for replacement fonts. Fixed where mouse drags release a touch and made keyboard movement use the full virtual stick range.  
+  `66cb83da` · `ec383039` · `903bbfb3` · `af768b65` · `508669fb`
+- **2026-10-09 · 零重力与调试 / Zero gravity and debugging** — 让需要摇动设备的零重力操作可以在电脑上触发。调试存档开始记录帧号，以便回到同一画面复查。  
+  Made the zero-gravity shake gesture work on PC. Debug save states began recording frame numbers so developers could revisit the same moment.  
+  `cfa483d4` · `44ac6a5a`
+- **2026-10-07 · 旧版付费模块 / Delisted bonus modules** — 研究原游戏的解锁和存档机制，使已下架的付费模块能够重新显示。同期补充纹理过滤与深度测试诊断。  
+  Early compatibility work used the game’s unlock and save paths to restore access to delisted bonus modules. Added diagnostics for texture filtering and depth testing.  
+  `4dd2875f` · `1820f00a` · `f3bd6242`
+- **2026-10-06 · 文字与纹理 / Text and textures** — 调整拉丁字母与数字的基线，修正界面缩放，开始跟踪 PVRTC 纹理解码，便于将画面中的贴图对应到资源。  
+  Aligned Latin text and digits to the baseline, corrected view scaling and began tracing PVRTC texture decoding to identify assets on screen.  
+  `e406f919` · `cae7e447` · `f6e78f83`
+- **2026-10-05 · 最早可核实的项目提交 / Earliest verified project commits** — 目前能查到的首批提交记录了 `HyperHLE_ds_compat` 对原版 iOS 1.3.34 的兼容工作。首批工作修正 C++ 运行时类型判断、画面提交时出现的黑窗，以及 UIKit、CoreGraphics、中文显示和字体度量问题。  
+  The first recorded project changes targeted the original iOS 1.3.34 game on top of HyperHLE snapshot `2281c140`. The fork was named `HyperHLE_ds_compat`. Early fixes covered C++ type checks, a black window during frame presentation, UIKit, CoreGraphics, Chinese localization and font metrics.  
+  `8c5fd2f3` · `93675b83` · `ed81cc8e` · `ef6ec697` · `cbb39521` · `69544e2e` · `9598a202`
+- **2026-09-26 · 确定技术路线 / Choosing HyperHLE** — 经过几天的资料收集和学习，我决定以 HyperHLE 为基础，沿用它运行原版 iOS 游戏的方式，针对《死亡空间》建立兼容分支。项目早期的 `CHANGES.md` 将当天的 HyperHLE 快照 `2281c140` 列为分支基线。  
+  After several days of research and learning how HyperHLE runs iOS games, I decided to build a Dead Space compatibility fork on top of it. The project’s original `CHANGES.md` identifies that day’s HyperHLE snapshot, `2281c140`, as the starting point.
+- **2026-09-22 · 本机项目启动 / Project kickoff** — 我在自己的电脑上启动了这个项目，开始收集资料，学习如何让原版 iOS《死亡空间》在其他平台上运行。  
+  I started the project on my own computer, gathering reference material and learning what it would take to run the original iOS version of Dead Space on other platforms.
+
+### 上游工作 / Earlier upstream work
+
+- **2026-09-14 HKT · 上游独立记录 / Separate upstream history** — 上游已有针对 Dead Space 的首次屏幕方向通知修复及默认启动选项。原提交所在时区为 9 月 13 日。这两条记录归功于上游开发者 ciciplusplus，未计入本项目的发行版本。  
+  Upstream developer ciciplusplus addressed a startup black screen by sending the initial orientation change and added default options for Dead Space. Both commits are dated September 13 in the author’s time zone. They are credited separately from this project’s releases.  
+  `8b37a45f` · `ba555248`
+
+> **原版内容还是复原项目新增功能？ / Original feature or restoration work?**  
+> 尸变体纹理差异、三种付费模块、额外模式和重型脉冲步枪来自原版 iOS 的版本差异。全画幅、高清文字和帧率控制由复原项目提供。  
+> The Necromorph texture differences, three premium modules, extra modes and Heavy Pulse Rifle come from the original iOS releases. Full-frame rendering, HD text and frame-rate controls are part of the restoration project.
