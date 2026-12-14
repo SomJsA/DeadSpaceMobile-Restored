@@ -78,15 +78,7 @@ Legacy IPA compatibility requests remain welcome through Issues and release comm
 
 ## [marker](如何获得vandal.marker.md) 与高清资源 / [Marker](如何获得vandal.marker.md) and HD resources
 
-以下镜像均包含 PC 安装所需的 [`vandal.marker`](如何获得vandal.marker.md)、高清纹理以及最适配的 IPA 版本。已有旧 [marker](如何获得vandal.marker.md) 可以继续沿用。
-
-All mirrors below include [`vandal.marker`](如何获得vandal.marker.md) for PC installation, HD textures, and the best-suited IPA version. Existing [marker](如何获得vandal.marker.md) files can continue to be used.
-
-| 镜像 / Mirror | 链接 / Link | 访问信息 / Access |
-| --- | --- | --- |
-| MEGA | [下载 / Download](https://mega.nz/folder/J6pDTLxK#SNPFjStjTsbSzP0d1FWQ2Q) | 无需额外提取码 / No extra code |
-| 百度网盘 / Baidu Netdisk | [下载 / Download](https://pan.baidu.com/s/1nlvVQSbl540G1ibmVWjaTQ) | 提取码 / Access code: `s0mj` |
-| 夸克网盘 / Quark Netdisk | [下载 / Download](https://pan.quark.cn/s/6805b3cc67ea?pwd=2wp7) | 提取码 / Access code: `2wp7` |
+[下载资源、校验 SHA-256 或查看 Windows R6 兼容 IPA 列表 / Download resources, verify SHA-256 or check Windows R6 IPA compatibility](如何获得vandal.marker.md)
 
 请使用安装器选择资源来源；不要把游戏资源、个人存档或签名凭据提交到本仓库。
 
@@ -145,7 +137,7 @@ IPA compatibility reports are welcome. Please do not upload game resources, pers
 
 Dates use Hong Kong time (UTC+8) and refer to 2026. Public releases are dated by GitHub publication. Some tags carry an earlier build date. Early deliveries and development milestones are listed separately.
 
-[各平台下载 / Downloads](#下载--downloads) · [资源镜像 / Mirrors](#marker-与高清资源--marker-and-hd-resources) · [反馈问题 / Report an issue](https://github.com/SomJsA/DeadSpaceMobile-Restored/issues/new/choose)
+[各平台下载 / Downloads](#下载--downloads) · [资源镜像 / Mirrors](如何获得vandal.marker.md) · [反馈问题 / Report an issue](https://github.com/SomJsA/DeadSpaceMobile-Restored/issues/new/choose)
 
 ### 2026-12-14 · R8 — 高帧率与更短的等待 / Higher frame rates, shorter waits
 
