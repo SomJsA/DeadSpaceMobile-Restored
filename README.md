@@ -22,7 +22,7 @@ An unofficial restoration based on version 1.3.34 of the original iOS game. Play
 | --- | --- | --- |
 | Windows x64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-pc) |
 | Android ARM64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-android) |
-| iOS／iPadOS ARM64 | [Releases](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases) | [Source](https://github.com/SomJsA/DeadSpaceLegacy-iOS) |
+| iOS／iPadOS ARM64 | [最新正式版 / Latest release](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/latest) | [Source](https://github.com/SomJsA/DeadSpaceLegacy-iOS) |
 | Linux x86_64 | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
 | macOS Apple Silicon | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
 
