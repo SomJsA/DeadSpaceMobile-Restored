@@ -81,7 +81,7 @@ Legacy IPA compatibility requests remain welcome through Issues and release comm
 
 ## [marker](如何获得vandal.marker.md) 与高清资源 / [Marker](如何获得vandal.marker.md) and HD resources
 
-[下载资源、校验 SHA-256 或查看 Windows R6 兼容 IPA 列表 / Download resources, verify SHA-256 or check Windows R6 IPA compatibility](如何获得vandal.marker.md)
+[Google Drive · `vandal.marker`](https://drive.google.com/file/d/1Y3J_khnFwWAmIHUsF7dzpf3s2xiwsU7V/view?usp=sharing) · [下载资源、校验 SHA-256 或查看 Windows R6 兼容 IPA 列表 / Download resources, verify SHA-256 or check Windows R6 IPA compatibility](如何获得vandal.marker.md)
 
 请使用安装器选择资源来源；不要把游戏资源、个人存档或签名凭据提交到本仓库。
 

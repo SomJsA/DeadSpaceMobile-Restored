@@ -18,12 +18,13 @@
 
 ## 下载 / Download
 
-任选一个镜像，找到并下载名为 `vandal.marker` 的文件。三个镜像还提供高清纹理和推荐的原版 IPA。
+Google Drive 链接直接打开 `vandal.marker` 文件页。MEGA、百度网盘和夸克网盘是文件夹，另有高清纹理和推荐的原版 IPA。
 
-Choose one mirror and download the file named `vandal.marker`. Each mirror also includes HD textures and the recommended original IPA.
+Google Drive opens the `vandal.marker` file directly. The MEGA, Baidu and Quark folders also include HD textures and the recommended original IPA.
 
 | 镜像 / Mirror | 链接 / Link | 访问信息 / Access |
 | --- | --- | --- |
+| Google Drive | [下载 / Download](https://drive.google.com/file/d/1Y3J_khnFwWAmIHUsF7dzpf3s2xiwsU7V/view?usp=sharing) | 单个文件 / Single file |
 | MEGA | [下载 / Download](https://mega.nz/folder/J6pDTLxK#SNPFjStjTsbSzP0d1FWQ2Q) | 无需额外提取码 / No extra code |
 | 百度网盘 / Baidu Netdisk | [下载 / Download](https://pan.baidu.com/s/1nlvVQSbl540G1ibmVWjaTQ) | 提取码 / Access code: `s0mj` |
 | 夸克网盘 / Quark Netdisk | [下载 / Download](https://pan.quark.cn/s/6805b3cc67ea?pwd=2wp7) | 提取码 / Access code: `2wp7` |
