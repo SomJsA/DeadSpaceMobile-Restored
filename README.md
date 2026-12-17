@@ -5,6 +5,9 @@
 
 An unofficial restoration based on version 1.3.34 of the original iOS game. Play with the iOS edition’s textures, extra modes and exclusive weapon on Windows, Android, iOS / iPadOS, Linux and macOS.
 
+本项目使用 AI 辅助开发，部分可选高清纹理也使用了 AI 放大。[了解详情](#ai-use)  
+I use AI to help develop this project and upscale some textures in the optional HD packs. [How I use AI](#ai-use)
+
 ## 使用提示 / Before you download
 
 - **升级前请备份存档。** 请从下表的 Releases 下载安装包，公开源码快照可能稍早。首次游玩建议使用智能分辨率。  
@@ -306,3 +309,36 @@ This timeline draws on the project founder’s account, local delivery records a
 > **原版内容还是复原项目新增功能？ / Original feature or restoration work?**  
 > 尸变体纹理差异、三种付费模块、额外模式和重型脉冲步枪来自原版 iOS 的版本差异。全画幅、高清文字和帧率控制由复原项目提供。  
 > The Necromorph texture differences, three premium modules, extra modes and Heavy Pulse Rifle come from the original iOS releases. Full-frame rendering, HD text and frame-rate controls are part of the restoration project.
+
+<a name="ai-use"></a>
+
+## AI 使用说明 / How I use AI
+
+**开发与文档**  
+我大量使用 AI 编程助手来编写和重构兼容层代码、分析崩溃日志、排查性能瓶颈和编写自动化测试。AI 也协助我起草文档和更新说明。
+
+**测试与发布**  
+我决定采用哪些改动、发布哪些版本。我会在真机上试玩，社区玩家也会提供存档、报告问题并复测修复。自动化测试和模拟器可以复现部分问题，但无法覆盖每款设备或每个关卡。各平台的公开源码快照可能晚于发布包。
+
+**原版游戏与高清纹理**  
+本项目基于 touchHLE 和 HyperHLE，运行原版 iOS 游戏的代码和数据。可选高清包中的部分贴图由原版纹理经 AI 模型离线放大制成。你可以选择原版纹理。各平台支持的高清档位不同。
+
+**Development and documentation**  
+I use AI coding assistants extensively to write and refactor compatibility code, analyze crash logs, investigate performance bottlenecks and write automated tests. AI also helps me draft documentation and release notes.
+
+**Testing and releases**  
+I decide which changes to keep and which builds to release. I playtest on real devices, and community players share saves, report bugs and try out fixes. Automated tests and simulators help reproduce specific issues, but they don’t cover every device or chapter. Public source snapshots may lag behind releases.
+
+**Original game and HD textures**  
+This project builds on touchHLE and HyperHLE to run the original iOS game code and data. I used AI models to upscale selected original textures offline for the optional HD packs. You can play with the original textures. Available HD options vary by platform.
+
+<details>
+<summary>高清纹理使用的模型 / Models used for HD textures</summary>
+
+| [`vandal.marker`](如何获得vandal.marker.md) | 制作方式 / How the textures were prepared |
+| --- | --- |
+| 2× | Real-ESRGAN (RealESRGAN_x4plus) |
+| 4× | 部分漫反射贴图使用 PBRify Upscaler V4。 / PBRify Upscaler V4 was used for selected diffuse textures. |
+| 6× | PBRify V4 和 GameUpV2-TSCUNet 放大至 8× 后，用 Lanczos 缩至 6×。 / The 8× textures made with PBRify V4 and GameUpV2-TSCUNet were downsampled to 6× using Lanczos. |
+
+</details>
