@@ -28,6 +28,7 @@ I use AI to help develop this project and upscale some textures in the optional 
 | iOS／iPadOS ARM64 | [最新正式版 / Latest release](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/latest) | [Source](https://github.com/SomJsA/DeadSpaceLegacy-iOS) |
 | Linux x86_64 | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
 | macOS Apple Silicon | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
+| 3DS | [走着瞧](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS/releases) | [Source](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS) |
 
 ## iOS 版独有内容与画面对照 / iOS exclusives and visual comparisons
 
