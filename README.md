@@ -23,11 +23,11 @@ I use AI to help develop this project and upscale some textures in the optional 
 
 | 平台 / Platform | 发布页 / Releases | 公开源码 / Public source |
 | --- | --- | --- |
-| Windows x64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-pc) |
-| Android ARM64 | [Releases](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-android) |
+| Windows x64 | [最新正式版 / Latest release](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/latest) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-pc) |
+| Android ARM64 | [最新正式版 / Latest release](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/latest) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-android) |
 | iOS／iPadOS ARM64 | [最新正式版 / Latest release](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/latest) | [Source](https://github.com/SomJsA/DeadSpaceLegacy-iOS) |
-| Linux x86_64 | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
-| macOS Apple Silicon | [Releases](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
+| Linux x86_64 | [最新正式版 / Latest release](https://github.com/SomJsA/HyperHLE_ds_compat-desktop/releases/latest) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
+| macOS Apple Silicon | [最新正式版 / Latest release](https://github.com/SomJsA/HyperHLE_ds_compat-desktop/releases/latest) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
 | 3DS | [走着瞧](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS/releases) | [Source](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS) |
 
 ## iOS 版独有内容与画面对照 / iOS exclusives and visual comparisons
@@ -185,7 +185,7 @@ Try Smart resolution first. Some loading stalls remain. A frame cap, screen refr
 
 During R8 development, the longest frame entering Chapter 1 on the same PC dropped from **1.15s to 0.84s** via Chapter Select and from **1.70s to 0.95s** via Story. Each number measures a single frame. They do not measure total loading time.
 
-[Windows](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261214-r8) · [Android](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261214-r8) · [iOS / iPadOS](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.92R8) · [macOS / Linux](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases/tag/20261214-r8-desktop)
+[Windows](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261214-r8) · [Android](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261214-r8) · [iOS / iPadOS](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.92R8) · macOS / Linux（原链接失效 / old link unavailable）
 
 ### 2026-12-12 – 12-13 · R6 → R7.3 — 从兼容原版到适配屏幕 / From compatibility to full-frame rendering
 
@@ -216,8 +216,8 @@ Windows 5:6 on the left, iPhone SE 3 in portrait on the right. Each capture reta
 
 | 版本 / Release | GitHub |
 | --- | --- |
-| R7 | [Windows R7](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261211-r7) · [Android R7](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261211-r7) · [iOS 0.91R7](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91R7) · [Mac / Linux R7](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases/tag/20261211-r7-desktop-beta1) |
-| R7.1 | [Windows R7.1](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261212-r7.1) · [Android R7.1](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261212-r7.1) · [iOS 0.91.1R7.1](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91.1R7.1) · [Mac / Linux R7.1](https://github.com/SomJsA/DeadSpaceMobile-Restored/releases/tag/20261212-r7.1-desktop) |
+| R7 | [Windows R7](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261211-r7) · [Android R7](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261211-r7) · [iOS 0.91R7](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91R7) · Mac / Linux R7（原链接失效 / old link unavailable） |
+| R7.1 | [Windows R7.1](https://github.com/SomJsA/HyperHLE_ds_compat-pc/releases/tag/20261212-r7.1) · [Android R7.1](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261212-r7.1) · [iOS 0.91.1R7.1](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91.1R7.1) · Mac / Linux R7.1（原链接失效 / old link unavailable） |
 | R7.2 | [Android R7.2](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/tag/20261213-r7.2) · [iOS 0.91.2R7.2](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91.2R7.2) |
 | R7.3 | [iOS 0.91.3R7.3](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/tag/0.91.3R7.3) |
 
