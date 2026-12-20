@@ -33,14 +33,6 @@ I use AI to help develop this project and upscale some textures in the optional 
 
 ## iOS 版独有内容与画面对照 / iOS exclusives and visual comparisons
 
-### 尸变体材质 / Necromorph textures
-
-两张图中，标为 **Reference** 的最左栏均为原版 Android 材质，其余栏为 iOS 材质。Android 截图的具体版本和画质设置尚未确认，各栏的取帧和镜头角度也不同。
-
-In both comparisons, the leftmost panel labeled **Reference** shows textures from the original Android edition. The remaining panels show iOS textures. The exact Android build and graphics settings are unconfirmed, and the frames and camera angles differ.
-
-![尸变体材质 · 左为 Android，中间和右侧为 iOS / Necromorph textures, Android on the left and iOS in the other two panels](media/Dead-Space-textures-combat.png)
-
 ### RIG 护甲 / RIG armor
 
 ![RIG 护甲 · 左为 Android，右为 iOS / RIG armor, Android on the left and iOS on the right](media/Dead-Space-textures-corridor.png)
@@ -48,6 +40,14 @@ In both comparisons, the leftmost panel labeled **Reference** shows textures fro
 **RIG 图两边都带有信用点增幅器（Credit Booster）、武器输出模块（Weapon Output Module）和护甲完整性模块（Armor Integrity Module）这三件附件。**它们原先通过 iOS App Store 内购取得。现在只能通过修改支持它们的后期 iOS 存档恢复；原版 Android 及对照过的早期 iOS 存档没有这些对应键。 [原 iOS 商店说明存档](https://gamefaqs.gamespot.com/iphone/620197-dead-space/data#description)
 
 **Both RIG panels show the Credit Booster, Weapon Output Module, and Armor Integrity Module.** Originally sold through iOS App Store in-app purchases, they can now be restored by editing a compatible later iOS save. The corresponding keys are absent from the original Android saves and the early iOS saves examined. [Archived App Store description](https://gamefaqs.gamespot.com/iphone/620197-dead-space/data#description)
+
+### 尸变体材质 / Necromorph textures
+
+两张图中，标为 **Reference** 的最左栏均为原版 Android 材质，其余栏为 iOS 材质。Android 截图的具体版本和画质设置尚未确认，各栏的取帧和镜头角度也不同。
+
+In both comparisons, the leftmost panel labeled **Reference** shows textures from the original Android edition. The remaining panels show iOS textures. The exact Android build and graphics settings are unconfirmed, and the frames and camera angles differ.
+
+![尸变体材质 · 左为 Android，中间和右侧为 iOS / Necromorph textures, Android on the left and iOS in the other two panels](media/Dead-Space-textures-combat.png)
 
 ## 模式与武器 / Modes and weapons
 
