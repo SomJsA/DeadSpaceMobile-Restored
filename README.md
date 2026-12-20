@@ -27,7 +27,7 @@ I use AI to help develop this project and upscale some textures in the optional 
 | Android ARM64 | [最新正式版 / Latest release](https://github.com/SomJsA/HyperHLE_ds_compat-android/releases/latest) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-android) |
 | iOS／iPadOS ARM64 | [最新正式版 / Latest release](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/latest) | [Source](https://github.com/SomJsA/DeadSpaceLegacy-iOS) |
 | Linux x86_64 | [最新正式版 / Latest release](https://github.com/SomJsA/HyperHLE_ds_compat-desktop/releases/latest) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
-| macOS Apple Silicon | [macOS R8.5](https://github.com/SomJsA/HyperHLE_ds_compat-desktop/releases/tag/20261217-r8.5-desktop) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
+| macOS Apple Silicon | [最新正式版 / Latest release](https://github.com/SomJsA/HyperHLE_ds_compat-desktop/releases/latest) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
 | 3DS | [走着瞧](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS/releases) | [Source](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS) |
 | VITA | [AOT翻译中](https://github.com/SomJsA/DeadSpaceMobile-Restored-VITA/releases) | [Source](https://github.com/SomJsA/DeadSpaceMobile-Restored-VITA) |
 
