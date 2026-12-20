@@ -29,6 +29,7 @@ I use AI to help develop this project and upscale some textures in the optional 
 | Linux x86_64 | [最新正式版 / Latest release](https://github.com/SomJsA/HyperHLE_ds_compat-desktop/releases/latest) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
 | macOS Apple Silicon | [最新正式版 / Latest release](https://github.com/SomJsA/HyperHLE_ds_compat-desktop/releases/latest) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
 | 3DS | [走着瞧](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS/releases) | [Source](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS) |
+| VITA | [AOT翻译中](https://github.com/SomJsA/DeadSpaceMobile-Restored-VITA/releases) | [Source](https://github.com/SomJsA/DeadSpaceMobile-Restored-VITA) |
 
 ## iOS 版独有内容与画面对照 / iOS exclusives and visual comparisons
 
