@@ -31,6 +31,12 @@ I use AI to help develop this project and upscale some textures in the optional 
 | 3DS | [走着瞧](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS/releases) | [Source](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS) |
 | VITA | [AOT翻译中](https://github.com/SomJsA/DeadSpaceMobile-Restored-VITA/releases) | [Source](https://github.com/SomJsA/DeadSpaceMobile-Restored-VITA) |
 
+**掌机移植进度 / Handheld development update**
+
+原 touchHLE 路线给 New 3DS 增加了运行开销，实测拿到了 436 秒一帧的“好成绩”。PS Vita 上的运行负载也高到无法实际游玩。两端将改用开销更低的实现方案，预计开发约一个月。
+
+The original touchHLE-based approach added overhead on New 3DS, yielding an “impressive” 436 seconds per frame in testing. The workload on PS Vita was also too heavy for playable performance. I’m moving both ports to a lower-overhead approach and estimate about one month of development.
+
 ## iOS 版独有内容与画面对照 / iOS exclusives and visual comparisons
 
 ### RIG 护甲 / RIG armor
