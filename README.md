@@ -34,7 +34,7 @@ This release lays the groundwork for future mod support. Stay tuned!
 | iOS／iPadOS ARM64 | [最新正式版 / Latest release](https://github.com/SomJsA/DeadSpaceLegacy-iOS/releases/latest) | [Source](https://github.com/SomJsA/DeadSpaceLegacy-iOS) |
 | Linux x86_64 | [最新正式版 / Latest release](https://github.com/SomJsA/HyperHLE_ds_compat-desktop/releases/latest) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
 | macOS Apple Silicon | [最新正式版 / Latest release](https://github.com/SomJsA/HyperHLE_ds_compat-desktop/releases/latest) | [Source](https://github.com/SomJsA/HyperHLE_ds_compat-desktop) |
-| 3DS | [走着瞧](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS/releases) | [Source](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS) |
+| 3DS | [双屏演示 / Dual-screen preview (Azahar)](https://www.reddit.com/r/DeadSpace/comments/1yvl1pe/dead_space_mobile_on_two_3ds_screens_a_c99_engine/) | [Source](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS) |
 | VITA | [AOT翻译中](https://github.com/SomJsA/DeadSpaceMobile-Restored-VITA/releases) | [Source](https://github.com/SomJsA/DeadSpaceMobile-Restored-VITA) |
 
 **掌机移植进度 / Handheld development update**
