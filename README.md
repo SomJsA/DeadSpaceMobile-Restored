@@ -10,16 +10,22 @@ I use AI to help develop this project and upscale some textures in the optional 
 
 ## 使用提示 / Before you download
 
-- **升级前请备份存档。** 请从下表的 Releases 下载安装包，公开源码快照可能稍早。首次游玩建议使用智能分辨率。  
-  **Back up your saves before updating.** Get the installer from Releases below. Public source snapshots may lag behind. Start with Smart resolution.
+- **升级前请备份存档。** 请从下表的 Releases 下载安装包，首次游玩建议使用智能分辨率。  
+  **Back up your saves before updating.** Get the installer from Releases below. Start with Smart resolution.
 - **Windows** 可导入原版 IPA、已有的 [`vandal.marker`](如何获得vandal.marker.md)，或从本项目的 iOS DATA 和 Android DATA / HD 安装包提取原版游戏。高清纹理仍需 [`vandal.marker`](如何获得vandal.marker.md)。  
   **Windows** accepts the original IPA or [`vandal.marker`](如何获得vandal.marker.md) and can extract verified original game data from this project’s iOS DATA and Android DATA / HD packages. HD textures still require [`vandal.marker`](如何获得vandal.marker.md).
-- **Android** 选择 DATA（原版纹理）或 HD（4× 纹理）其一。**iOS / iPadOS** 的 DATA IPA 需签名侧载，游戏采用静态 ARM64 转译，无需 JIT。  
-  **Android** users can choose DATA (original textures) or HD (4× textures). **iOS / iPadOS** users need to sign and sideload the DATA IPA. The game uses ahead-of-time ARM64 translation and runs without JIT.
+- **Android** 首次安装选 DATA（原版纹理）或 HD（4× 纹理）。SHELL_UPDATEONLY 可以用于在 HD 或 DATA 版本上覆盖安装。**iOS / iPadOS** 的 DATA IPA 需签名侧载，游戏采用静态 ARM64 转译，无需 JIT。  
+  **Android** users can start with DATA (original textures) or HD (4× textures). To update either installation, use SHELL_UPDATEONLY. **iOS / iPadOS** users need to sign and sideload the DATA IPA. The game uses ahead-of-time ARM64 translation and runs without JIT.
 
 [报告问题 / Report an issue](https://github.com/SomJsA/DeadSpaceMobile-Restored/issues/new/choose)
 
 ## 下载 / Downloads
+
+**R8.9.0Q** · 在交易站的「额外内容」中更换已购护甲，选择保留最高防护或按外观等级减伤。启动器可切换仿原版高清字幕、固定渲染短边、调整音频缓冲和开启手柄陀螺仪瞄准。  
+Open **Extras** at a store to wear a suit you own and choose its protection. The launcher now offers Classic HD subtitles, fixed rendering resolution, audio buffer settings and optional gyro aiming on supported controllers.
+
+本版已内置部分 MOD 扩展能力，敬请期待。  
+This release lays the groundwork for future mod support. Stay tuned!
 
 | 平台 / Platform | 发布页 / Releases | 公开源码 / Public source |
 | --- | --- | --- |
@@ -43,9 +49,13 @@ The original touchHLE-based approach added overhead on New 3DS, yielding an “i
 
 ![RIG 护甲 · 左为 Android，右为 iOS / RIG armor, Android on the left and iOS on the right](media/Dead-Space-textures-corridor.png)
 
-**RIG 图两边都带有信用点增幅器（Credit Booster）、武器输出模块（Weapon Output Module）和护甲完整性模块（Armor Integrity Module）这三件附件。**它们原先通过 iOS App Store 内购取得。现在只能通过修改支持它们的后期 iOS 存档恢复；原版 Android 及对照过的早期 iOS 存档没有这些对应键。 [原 iOS 商店说明存档](https://gamefaqs.gamespot.com/iphone/620197-dead-space/data#description)
+**RIG 图两边都带有信用点增幅器（Credit Booster）、武器输出模块（Weapon Output Module）和护甲完整性模块（Armor Integrity Module）这三件附件。**它们原先通过 iOS App Store 内购取得。
 
-**Both RIG panels show the Credit Booster, Weapon Output Module, and Armor Integrity Module.** Originally sold through iOS App Store in-app purchases, they can now be restored by editing a compatible later iOS save. The corresponding keys are absent from the original Android saves and the early iOS saves examined. [Archived App Store description](https://gamefaqs.gamespot.com/iphone/620197-dead-space/data#description)
+在局内交易站打开 **额外内容**。进入 **内购模块** 可分别开关伤害、护甲和信用点模块。进入 **护甲换装** 可穿回已经购买的防护服。默认继承最高已购防护，关闭继承则按穿着的等级减伤。选择「应用」生效，应用前返回可取消。两个页面均可离线使用，无需付费。 [原 iOS 商店说明存档](https://gamefaqs.gamespot.com/iphone/620197-dead-space/data#description)
+
+**Both RIG panels show the Credit Booster, Weapon Output Module, and Armor Integrity Module.**
+
+Open **Extras** at an in-game store. Under **IAP modules**, toggle Damage, Armor and Credits independently. **Suit wardrobe** lets you wear any suit you already own. Keep your best protection by default, or turn off **Keep best armor stats** to use the protection of the suit you wear. Select **Apply** to save or go back to cancel. Both options work offline and are free. [Archived App Store description](https://gamefaqs.gamespot.com/iphone/620197-dead-space/data#description)
 
 ### 尸变体材质 / Necromorph textures
 
@@ -73,10 +83,10 @@ The original Android release has Story mode. Later iOS releases add chapter sele
 
 - **Windows x64** — EXE 和无密码 ZIP 提供同一安装器。首次安装可导入支持的原版 IPA，推荐匹配 1.3.34 的 [`vandal.marker`](如何获得vandal.marker.md)。覆盖升级可留空资源来源。旧版 IPA 的验收范围见 [兼容表](https://github.com/SomJsA/HyperHLE_ds_compat-pc/blob/20261208-r6/ADAPTATION-STATUS.md)。  
   The EXE and password-free ZIP contain the same installer. First-time setup accepts a supported original IPA or the recommended 1.3.34 [`vandal.marker`](如何获得vandal.marker.md). Existing users can leave the resource field blank when upgrading. See the [compatibility matrix](https://github.com/SomJsA/HyperHLE_ds_compat-pc/blob/20261208-r6/ADAPTATION-STATUS.md) for legacy IPA coverage.
-- **Android ARM64** — DATA 使用原版纹理，HD 内置 4× 高清纹理。两个包使用同一应用 ID，选择一个安装。折叠屏和挖孔屏待专项验证。  
-  DATA uses the original textures. HD includes 4× textures. Both share the same app ID, so choose one to install. Foldables and display cutouts still need dedicated testing.
-- **iOS／iPadOS** — 未签名 DATA IPA 需要签名侧载。Duo 实验性支持在按下 Play 时锁定画幅，翻盖后等比显示，必要时留边。实体 Duo 与 iPad 待测。  
-  The unsigned DATA IPA requires signing and sideloading. Experimental Duo support locks the aspect ratio at Play and scales to fit after folding, adding bars when needed. Physical Duo and iPad testing is pending.
+- **Android ARM64** — DATA 使用原版纹理，HD 内置 4× 高清纹理。SHELL_UPDATEONLY 可以用于在 HD 或 DATA 版本上覆盖安装。升级前请备份存档。如果启动器提示缺少游戏资源，用 DATA 或 HD 覆盖安装，保留现有应用。折叠屏和挖孔屏待专项验证。  
+  DATA uses original textures and HD includes 4× textures. SHELL_UPDATEONLY can update either installation. Back up your saves first. If the launcher reports missing resources, install DATA or HD over the app. Foldables and display cutouts still need dedicated testing.
+- **iOS／iPadOS** — 未签名 DATA IPA 需要签名侧载。iOS 15 跳过开发者模式步骤。[安装教程](https://github.com/SomJsA/DeadSpaceLegacy-iOS/blob/HEAD/INSTALL.zh-CN.md)。Duo 实验性支持在按下 Play 时锁定画幅，翻盖后等比显示，必要时留边。实体 Duo 与 iPad 待测。  
+  The unsigned DATA IPA requires signing and sideloading. Skip Developer Mode on iOS 15. [Installation guide](https://github.com/SomJsA/DeadSpaceLegacy-iOS/blob/HEAD/INSTALL.md). Experimental Duo support locks the aspect ratio at Play and scales to fit after folding, adding bars when needed. Physical Duo and iPad testing is pending.
 - **Linux x86_64** — 提供 DEB 和便携 tar.gz。测试覆盖 Debian VM 和软件渲染，原生 GPU 与 Wayland 待测。  
   Available as a DEB and a portable tar.gz. Tests covered a Debian VM and software rendering. Native GPU and Wayland testing is pending.
 - **macOS Apple Silicon** — 解压 ZIP，首次使用请自备原版 1.3.34 IPA 或兼容 [marker](如何获得vandal.marker.md)。该 App 采用 ad-hoc 签名，未做公证。Retina 2× 和实体键鼠待测。  
